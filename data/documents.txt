@@ -1,0 +1,5 @@
+1|Jackfruit is a tropical fruit rich in nutrients
+2|Python is widely used for machine learning
+3|Search engines use vector space models
+4|Jackfruit can be used in vegan cooking
+5|Machine learning improves search engines
