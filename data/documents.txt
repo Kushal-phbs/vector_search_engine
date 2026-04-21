@@ -1,5 +1,30 @@
-1|Jackfruit is a tropical fruit rich in nutrients
-2|Python is widely used for machine learning
-3|Search engines use vector space models
-4|Jackfruit can be used in vegan cooking
-5|Machine learning improves search engines
+1|Machine learning is a subset of artificial intelligence that enables systems to learn from data automatically.
+2|Deep learning uses neural networks with many layers to model complex patterns in large datasets.
+3|Natural language processing allows computers to understand and generate human language effectively.
+4|Computer vision enables machines to interpret and analyze visual information from images and videos.
+5|Reinforcement learning trains agents to make decisions by rewarding desired actions and behaviors.
+6|Linear algebra is the branch of mathematics dealing with vectors, matrices, and linear transformations.
+7|Singular value decomposition factorizes a matrix into three matrices U, Sigma, and V transpose.
+8|Principal component analysis uses eigenvectors to reduce the dimensionality of high-dimensional data.
+9|Eigenvalues and eigenvectors are fundamental concepts in linear algebra and matrix analysis.
+10|Matrix multiplication is a core operation in linear algebra used widely in machine learning models.
+11|Python is a versatile programming language popular in data science and machine learning development.
+12|NumPy provides efficient array operations and mathematical functions for scientific computing in Python.
+13|Scikit-learn is a machine learning library offering tools for classification, regression, and clustering.
+14|Pandas is a Python library for data manipulation and analysis using dataframes and series structures.
+15|TensorFlow and PyTorch are deep learning frameworks used to build and train neural networks efficiently.
+16|Information retrieval is the process of searching and obtaining relevant information from large collections.
+17|TF-IDF stands for term frequency inverse document frequency used in text ranking and search engines.
+18|Cosine similarity measures the angle between two vectors to determine how similar documents are.
+19|Latent semantic analysis applies SVD to the term-document matrix to uncover hidden semantic topics.
+20|Search engines use vector space models to rank documents by relevance to a user query.
+21|Data preprocessing involves cleaning and transforming raw data before feeding it into models.
+22|Feature extraction converts raw input data into numerical representations suitable for machine learning.
+23|Gradient descent is an optimization algorithm used to minimize the loss function during model training.
+24|Overfitting occurs when a model learns noise in training data and fails to generalize to new data.
+25|Cross validation is a technique to evaluate model performance by splitting data into multiple folds.
+26|Gaussian elimination is a method to solve systems of linear equations by row reduction operations.
+27|A system of linear equations can be represented as a matrix equation of the form Ax equals b.
+28|Row echelon form is achieved by applying elementary row operations during Gaussian elimination.
+29|Back substitution solves the upper triangular system obtained after Gaussian elimination forward pass.
+30|Linear transformations map vectors from one vector space to another while preserving addition and scaling.

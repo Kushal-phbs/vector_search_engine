@@ -109,14 +109,5 @@ cos(θ) = (A · B) / (||A|| ||B||)
 * Cosine similarity
 * Basic Information Retrieval system design
 
----
-
-## 👨‍💻 Author
-
-* Your Name
-
----
-
-## 📄 License
 
 This project is for educational purposes.
